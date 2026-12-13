@@ -28,6 +28,26 @@ irm https://raw.githubusercontent.com/sidthesloth92/dbastrosuite-releases/main/c
 Full guide: [celestory/README.md](celestory/README.md).
 Manual downloads: [Celestory releases](https://github.com/sidthesloth92/dbastrosuite-releases/releases?q=celestory).
 
+## Sortronomy
+
+Organize astrophotography FITS files by camera, target, date and filter, read
+straight from the headers. Web page: [dbastrosuite.com/tool/sortronomy](https://dbastrosuite.com/tool/sortronomy).
+
+macOS & Linux:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/sidthesloth92/dbastrosuite-releases/main/sortronomy/install.sh | sh
+```
+
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/sidthesloth92/dbastrosuite-releases/main/sortronomy/install.ps1 | iex
+```
+
+Full guide: [sortronomy/README.md](sortronomy/README.md).
+Manual downloads: [Sortronomy releases](https://github.com/sidthesloth92/dbastrosuite-releases/releases?q=sortronomy).
+
 ## Reporting a problem
 
 Found a bug or have an idea? [Open an issue](https://github.com/sidthesloth92/dbastrosuite-releases/issues/new)
